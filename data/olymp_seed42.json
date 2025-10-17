@@ -1,0 +1,302 @@
+[
+  {
+    "problem_id": 3081,
+    "task": "Some portions of the line $y=4 x$ lie below the curve $y=10 \\pi \\sin ^{2} x$, and other portions lie above the curve. Compute the sum of the lengths of all the segments of the graph of $y=4 x$ that lie in the first quadrant, below the graph of $y=10 \\pi \\sin ^{2} x$.",
+    "gold": "['$\\\\frac{5 \\\\pi}{4} \\\\sqrt{17}$']",
+    "source_index": 654
+  },
+  {
+    "problem_id": 2171,
+    "task": "Find all functions $f: \\mathbb{Q} \\rightarrow \\mathbb{Q}$ such that the equation\n\nholds for all rational numbers $x$ and $y$.\n\n$$\nf(x f(x)+y)=f(y)+x^{2}\n$$\n\nHere, $\\mathbb{Q}$ denotes the set of rational numbers.",
+    "gold": "['$f(x)=x,f(x)=-x$']",
+    "source_index": 114
+  },
+  {
+    "problem_id": 1724,
+    "task": "2500 chess kings have to be placed on a $100 \\times 100$ chessboard so that\n\n(i) no king can capture any other one (i.e. no two kings are placed in two squares sharing a common vertex);\n\n(ii) each row and each column contains exactly 25 kings.\n\nFind the number of such arrangements. (Two arrangements differing by rotation or symmetry are supposed to be different.)",
+    "gold": "['2']",
+    "source_index": 25
+  },
+  {
+    "problem_id": 2524,
+    "task": "Determine all real numbers $x>0$ for which\n\n$$\n\\log _{4} x-\\log _{x} 16=\\frac{7}{6}-\\log _{x} 8\n$$",
+    "gold": "['$2^{-2 / 3}$, $8$']",
+    "source_index": 281
+  },
+  {
+    "problem_id": 2463,
+    "task": "A multiplicative partition of a positive integer $n \\geq 2$ is a way of writing $n$ as a product of one or more integers, each greater than 1. Note that we consider a positive integer to be a multiplicative partition of itself. Also, the order of the factors in a partition does not matter; for example, $2 \\times 3 \\times 5$ and $2 \\times 5 \\times 3$ are considered to be the same partition of 30 . For each positive integer $n \\geq 2$, define $P(n)$ to be the number of multiplicative partitions of $n$. We also define $P(1)=1$. Note that $P(40)=7$, since the multiplicative partitions of 40 are $40,2 \\times 20,4 \\times 10$, $5 \\times 8,2 \\times 2 \\times 10,2 \\times 4 \\times 5$, and $2 \\times 2 \\times 2 \\times 5$.\n\n(In each part, we use \"partition\" to mean \"multiplicative partition\". We also call the numbers being multiplied together in a given partition the \"parts\" of the partition.)\nDetermine the value of $P(64)$.",
+    "gold": "['11']",
+    "source_index": 250
+  },
+  {
+    "problem_id": 2423,
+    "task": "Determine all values of $k$ for which the points $A(1,2), B(11,2)$ and $C(k, 6)$ form a right-angled triangle.",
+    "gold": "['1,3,9,11']",
+    "source_index": 228
+  },
+  {
+    "problem_id": 2258,
+    "task": "The Sieve of Sundaram uses the following infinite table of positive integers:\n\n| 4 | 7 | 10 | 13 | $\\cdots$ |\n| :---: | :---: | :---: | :---: | :---: |\n| 7 | 12 | 17 | 22 | $\\cdots$ |\n| 10 | 17 | 24 | 31 | $\\cdots$ |\n| 13 | 22 | 31 | 40 | $\\cdots$ |\n| $\\vdots$ | $\\vdots$ | $\\vdots$ | $\\vdots$ |  |\n\nThe numbers in each row in the table form an arithmetic sequence. The numbers in each column in the table form an arithmetic sequence. The first four entries in each of the first four rows and columns are shown.\nDetermine a formula for the number in the $R$ th row and $C$ th column.",
+    "gold": "['$2RC+R+C$']",
+    "source_index": 142
+  },
+  {
+    "problem_id": 2099,
+    "task": "Let $A B C$ be a triangle with $A B=A C$. The angle bisectors of $A$ and $B$ meet the sides $B C$ and $A C$ in $D$ and $E$, respectively. Let $K$ be the incenter of triangle $A D C$. Suppose that $\\angle B E K=45^{\\circ}$. Find all possible values of $\\angle B A C$.",
+    "gold": "['$90^{\\\\circ}$,$60^{\\\\circ}$']",
+    "source_index": 104
+  },
+  {
+    "problem_id": 2952,
+    "task": "An integer $N$ is worth 1 point for each pair of digits it contains that forms a prime in its original order. For example, 6733 is worth 3 points (for 67,73 , and 73 again), and 20304 is worth 2 points (for 23 and 03). Compute the smallest positive integer that is worth exactly 11 points. [Note: Leading zeros are not allowed in the original integer.]",
+    "gold": "['100337']",
+    "source_index": 558
+  },
+  {
+    "problem_id": 2022,
+    "task": "Find all positive integers $n>2$ such that\n\n$$\nn ! \\mid \\prod_{\\substack{p<q \\leqslant n \\\\ p, q \\text { primes }}}(p+q)\n$$",
+    "gold": "['7']",
+    "source_index": 89
+  },
+  {
+    "problem_id": 3006,
+    "task": "Regular tetrahedra $J A N E, J O H N$, and $J O A N$ have non-overlapping interiors. Compute $\\tan \\angle H A E$.",
+    "gold": "['$\\\\frac{5 \\\\sqrt{2}}{2}$']",
+    "source_index": 604
+  },
+  {
+    "problem_id": 2761,
+    "task": "The degree-measures of the interior angles of convex hexagon TIEBRK are all integers in arithmetic progression. Compute the least possible degree-measure of the smallest interior angle in hexagon TIEBRK.",
+    "gold": "['65']",
+    "source_index": 432
+  },
+  {
+    "problem_id": 1766,
+    "task": "Determine all pairs $(x, y)$ of integers satisfying the equation\n\n$$\n1+2^{x}+2^{2 x+1}=y^{2}\n$$",
+    "gold": "['$(0,2),(0,-2),(4,23),(4,-23)$']",
+    "source_index": 32
+  },
+  {
+    "problem_id": 1750,
+    "task": "A diagonal of a regular 2006-gon is called odd if its endpoints divide the boundary into two parts, each composed of an odd number of sides. Sides are also regarded as odd diagonals.\n\nSuppose the 2006-gon has been dissected into triangles by 2003 nonintersecting diagonals. Find the maximum possible number of isosceles triangles with two odd sides.",
+    "gold": "['$1003$']",
+    "source_index": 30
+  },
+  {
+    "problem_id": 2040,
+    "task": "Let $k$ be a positive integer. The organising committee of a tennis tournament is to schedule the matches for $2 k$ players so that every two players play once, each day exactly one match is played, and each player arrives to the tournament site the day of his first match, and departs the day of his last match. For every day a player is present on the tournament, the committee has to pay 1 coin to the hotel. The organisers want to design the schedule so as to minimise the total cost of all players' stays. Determine this minimum cost.",
+    "gold": "['$k\\\\left(4 k^{2}+k-1\\\\right) / 2$']",
+    "source_index": 95
+  },
+  {
+    "problem_id": 2415,
+    "task": "For every real number $x$, define $\\lfloor x\\rfloor$ to be equal to the greatest integer less than or equal to $x$. (We call this the \"floor\" of $x$.) For example, $\\lfloor 4.2\\rfloor=4,\\lfloor 5.7\\rfloor=5$, $\\lfloor-3.4\\rfloor=-4,\\lfloor 0.4\\rfloor=0$, and $\\lfloor 2\\rfloor=2$.\nDetermine a polynomial $p(x)$ so that for every positive integer $m>4$,\n\n$$\n\\lfloor p(m)\\rfloor=\\left\\lfloor\\frac{1}{3}\\right\\rfloor+\\left\\lfloor\\frac{2}{3}\\right\\rfloor+\\left\\lfloor\\frac{3}{3}\\right\\rfloor+\\ldots+\\left\\lfloor\\frac{m-2}{3}\\right\\rfloor+\\left\\lfloor\\frac{m-1}{3}\\right\\rfloor\n$$\n\n(The sum has $m-1$ terms.)\n\nA polynomial $f(x)$ is an algebraic expression of the form $f(x)=a_{n} x^{n}+a_{n-1} x^{n-1}+\\cdots+a_{1} x+a_{0}$ for some integer $n \\geq 0$ and for some real numbers $a_{n}, a_{n-1}, \\ldots, a_{1}, a_{0}$.",
+    "gold": "['$p(x)=\\\\frac{(x-1)(x-2)}{6}$']",
+    "source_index": 223
+  },
+  {
+    "problem_id": 2440,
+    "task": "In a short-track speed skating event, there are five finalists including two Canadians. The first three skaters to finish the race win a medal. If all finalists have the same chance of finishing in any position, what is the probability that neither Canadian wins a medal?",
+    "gold": "['$\\\\frac{1}{10}$']",
+    "source_index": 238
+  },
+  {
+    "problem_id": 2890,
+    "task": "An ellipse in the first quadrant is tangent to both the $x$-axis and $y$-axis. One focus is at $(3,7)$, and the other focus is at $(d, 7)$. Compute $d$.",
+    "gold": "['$\\\\frac{49}{3}$']",
+    "source_index": 517
+  },
+  {
+    "problem_id": 3018,
+    "task": "Triangle $A B C$ is inscribed in circle $\\omega$. The tangents to $\\omega$ at $B$ and $C$ meet at point $T$. The tangent to $\\omega$ at $A$ intersects the perpendicular bisector of $\\overline{A T}$ at point $P$. Given that $A B=14, A C=30$, and $B C=40$, compute $[P B C]$.",
+    "gold": "['$\\\\frac{800}{3}$']",
+    "source_index": 616
+  },
+  {
+    "problem_id": 1737,
+    "task": "Find all pairs $(m, n)$ of nonnegative integers for which\n\n$$\nm^{2}+2 \\cdot 3^{n}=m\\left(2^{n+1}-1\\right)\n\\tag{1}\n$$",
+    "gold": "['$(6,3),(9,3),(9,5),(54,5)$']",
+    "source_index": 27
+  },
+  {
+    "problem_id": 2970,
+    "task": "Let $T=98721$, and let $K$ be the sum of the digits of $T$. Let $A_{n}$ be the number of ways to tile a $1 \\times n$ rectangle using $1 \\times 3$ and $1 \\times 1$ tiles that do not overlap. Tiles of both types need not be used; for example, $A_{3}=2$ because a $1 \\times 3$ rectangle can be tiled with three $1 \\times 1$ tiles or one $1 \\times 3$ tile. Compute the smallest value of $n$ such that $A_{n} \\geq K$.",
+    "gold": "['10']",
+    "source_index": 574
+  },
+  {
+    "problem_id": 2370,
+    "task": "Determine all real values of $x$ for which $(x+8)^{4}=(2 x+16)^{2}$.",
+    "gold": "['-6,-8,-10']",
+    "source_index": 203
+  },
+  {
+    "problem_id": 3092,
+    "task": "Let $T=5$. Compute the number of positive divisors of the number $20^{4} \\cdot 11^{T}$ that are perfect cubes.",
+    "gold": "['12']",
+    "source_index": 665
+  },
+  {
+    "problem_id": 2754,
+    "task": "In a sequence of $n$ consecutive positive integers, where $n>1$, an element of the sequence is said to be cromulent if it is relatively prime to all other numbers in the sequence. Every element of a sequence with $n=2$ is cromulent because any two consecutive integers are relatively prime to each other.\nFind the maximum and minimum possible number of cromulent elements in a sequence of $n$ consecutive positive integers with $n=7$.",
+    "gold": "['1,3']",
+    "source_index": 429
+  },
+  {
+    "problem_id": 2420,
+    "task": "The equations $y=a(x-2)(x+4)$ and $y=2(x-h)^{2}+k$ represent the same parabola. What are the values of $a, h$ and $k$ ?",
+    "gold": "['$2,-1,-18$']",
+    "source_index": 225
+  },
+  {
+    "problem_id": 2791,
+    "task": "The four zeros of the polynomial $x^{4}+j x^{2}+k x+225$ are distinct real numbers in arithmetic progression. Compute the value of $j$.",
+    "gold": "['-50']",
+    "source_index": 459
+  },
+  {
+    "problem_id": 3004,
+    "task": "Elizabeth is in an \"escape room\" puzzle. She is in a room with one door which is locked at the start of the puzzle. The room contains $n$ light switches, each of which is initially off. Each minute, she must flip exactly $k$ different light switches (to \"flip\" a switch means to turn it on if it is currently off, and off if it is currently on). At the end of each minute, if all of the switches are on, then the door unlocks and Elizabeth escapes from the room.\n\nLet $E(n, k)$ be the minimum number of minutes required for Elizabeth to escape, for positive integers $n, k$ with $k \\leq n$. For example, $E(2,1)=2$ because Elizabeth cannot escape in one minute (there are two switches and one must be flipped every minute) but she can escape in two minutes (by flipping Switch 1 in the first minute and Switch 2 in the second minute). Define $E(n, k)=\\infty$ if the puzzle is impossible to solve (that is, if it is impossible to have all switches on at the end of any minute).\n\nFor convenience, assume the $n$ light switches are numbered 1 through $n$.\nOne might guess that in most cases, $E(n, k) \\approx \\frac{n}{k}$. In light of this guess, define the inefficiency of the ordered pair $(n, k)$, denoted $I(n, k)$, as\n\n$$\nI(n, k)=E(n, k)-\\frac{n}{k}\n$$\n\nif $E(n, k) \\neq \\infty$. If $E(n, k)=\\infty$, then by convention, $I(n, k)$ is undefined.\n\nCompute $I(6,3)$.",
+    "gold": "['0']",
+    "source_index": 603
+  },
+  {
+    "problem_id": 2531,
+    "task": "In an arithmetic sequence, the first term is 1 and the last term is 19 . The sum of all the terms in the sequence is 70 . How many terms does the sequence have? (An arithmetic sequence is a sequence in which each term after the first is obtained from the previous term by adding a constant. For example, 3, 5, 7, 9 is an arithmetic sequence with four terms.)",
+    "gold": "['7']",
+    "source_index": 284
+  },
+  {
+    "problem_id": 1620,
+    "task": "Let $n \\geqslant 2$ be an integer, and let $f$ be a $4 n$-variable polynomial with real coefficients. Assume that, for any $2 n$ points $\\left(x_{1}, y_{1}\\right), \\ldots,\\left(x_{2 n}, y_{2 n}\\right)$ in the plane, $f\\left(x_{1}, y_{1}, \\ldots, x_{2 n}, y_{2 n}\\right)=0$ if and only if the points form the vertices of a regular $2 n$-gon in some order, or are all equal.\n\n\n\nDetermine the smallest possible degree of $f$.",
+    "gold": "['$2n$']",
+    "source_index": 6
+  },
+  {
+    "problem_id": 2301,
+    "task": "For some positive integers $k$, the parabola with equation $y=\\frac{x^{2}}{k}-5$ intersects the circle with equation $x^{2}+y^{2}=25$ at exactly three distinct points $A, B$ and $C$. Determine all such positive integers $k$ for which the area of $\\triangle A B C$ is an integer.",
+    "gold": "['1,2,5,8,9']",
+    "source_index": 163
+  },
+  {
+    "problem_id": 2646,
+    "task": "The arithmetic sequences $a_{1}, a_{2}, a_{3}, \\ldots, a_{20}$ and $b_{1}, b_{2}, b_{3}, \\ldots, b_{20}$ consist of 40 distinct positive integers, and $a_{20}+b_{14}=1000$. Compute the least possible value for $b_{20}+a_{14}$.",
+    "gold": "['10']",
+    "source_index": 348
+  },
+  {
+    "problem_id": 2289,
+    "task": "Suppose that $f(a)=2 a^{2}-3 a+1$ for all real numbers $a$ and $g(b)=\\log _{\\frac{1}{2}} b$ for all $b>0$. Determine all $\\theta$ with $0 \\leq \\theta \\leq 2 \\pi$ for which $f(g(\\sin \\theta))=0$.",
+    "gold": "['$\\\\frac{1}{6} \\\\pi, \\\\frac{5}{6} \\\\pi, \\\\frac{1}{4} \\\\pi, \\\\frac{3}{4} \\\\pi$']",
+    "source_index": 159
+  },
+  {
+    "problem_id": 2409,
+    "task": "Suppose that $\\triangle A B C$ is right-angled at $B$ and has $A B=n(n+1)$ and $A C=(n+1)(n+4)$, where $n$ is a positive integer. Determine the number of positive integers $n<100000$ for which the length of side $B C$ is also an integer.",
+    "gold": "['222']",
+    "source_index": 220
+  },
+  {
+    "problem_id": 2642,
+    "task": "Compute the sum of all values of $k$ for which there exist positive real numbers $x$ and $y$ satisfying the following system of equations.\n\n$$\n\\left\\{\\begin{aligned}\n\\log _{x} y^{2}+\\log _{y} x^{5} & =2 k-1 \\\\\n\\log _{x^{2}} y^{5}-\\log _{y^{2}} x^{3} & =k-3\n\\end{aligned}\\right.\n$$",
+    "gold": "['$\\\\frac{43}{48}$']",
+    "source_index": 344
+  },
+  {
+    "problem_id": 2037,
+    "task": "Queenie and Horst play a game on a $20 \\times 20$ chessboard. In the beginning the board is empty. In every turn, Horst places a black knight on an empty square in such a way that his new knight does not attack any previous knights. Then Queenie places a white queen on an empty square. The game gets finished when somebody cannot move.\n\nFind the maximal positive $K$ such that, regardless of the strategy of Queenie, Horst can put at least $K$ knights on the board.",
+    "gold": "['100']",
+    "source_index": 94
+  },
+  {
+    "problem_id": 2707,
+    "task": "Paul was planning to buy 20 items from the ARML shop. He wanted some mugs, which cost $\\$ 10$ each, and some shirts, which cost $\\$ 6$ each. After checking his wallet he decided to put $40 \\%$ of the mugs back. Compute the number of dollars he spent on the remaining items.",
+    "gold": "['120']",
+    "source_index": 389
+  },
+  {
+    "problem_id": 2075,
+    "task": "Let $\\mathbb{Z}_{>0}$ be the set of positive integers. Find all functions $f: \\mathbb{Z}_{>0} \\rightarrow \\mathbb{Z}_{>0}$ such that\n\n$$\nm^{2}+f(n) \\mid m f(m)+n\n$$\n\nfor all positive integers $m$ and $n$.",
+    "gold": "['$f(n)=n$']",
+    "source_index": 99
+  },
+  {
+    "problem_id": 2665,
+    "task": "Regular hexagon $A B C D E F$ and regular hexagon $G H I J K L$ both have side length 24 . The hexagons overlap, so that $G$ is on $\\overline{A B}, B$ is on $\\overline{G H}, K$ is on $\\overline{D E}$, and $D$ is on $\\overline{J K}$. If $[G B C D K L]=\\frac{1}{2}[A B C D E F]$, compute $L F$.",
+    "gold": "['18']",
+    "source_index": 367
+  },
+  {
+    "problem_id": 2650,
+    "task": "Let $T=2 \\sqrt{2}$. In a right triangle, one leg has length $T^{2}$ and the other leg is 2 less than the hypotenuse. Compute the triangle's perimeter.",
+    "gold": "['40']",
+    "source_index": 352
+  },
+  {
+    "problem_id": 3020,
+    "task": "Let $T$ = 39. Emile randomly chooses a set of $T$ cards from a standard deck of 52 cards. Given that Emile's set contains no clubs, compute the probability that his set contains three aces.",
+    "gold": "['1']",
+    "source_index": 618
+  },
+  {
+    "problem_id": 2502,
+    "task": "Define $f(x)=\\sin ^{6} x+\\cos ^{6} x+k\\left(\\sin ^{4} x+\\cos ^{4} x\\right)$ for some real number $k$.\nDetermine all real numbers $k$ for which there exists a real number $c$ such that $f(c)=0$.",
+    "gold": "['$[-1,-\\\\frac{1}{2}]$']",
+    "source_index": 270
+  },
+  {
+    "problem_id": 1833,
+    "task": "Find all pairs $(p, q)$ of prime numbers with $p>q$ for which the number\n\n$$\n\\frac{(p+q)^{p+q}(p-q)^{p-q}-1}{(p+q)^{p-q}(p-q)^{p+q}-1}\n$$\n\nis an integer.",
+    "gold": "['$(3,2)$']",
+    "source_index": 44
+  },
+  {
+    "problem_id": 2802,
+    "task": "Let $T=256$. Let $\\mathcal{R}$ be the region in the plane defined by the inequalities $x^{2}+y^{2} \\geq T$ and $|x|+|y| \\leq \\sqrt{2 T}$. Compute the area of region $\\mathcal{R}$.",
+    "gold": "['$1024-256 \\\\pi$']",
+    "source_index": 470
+  },
+  {
+    "problem_id": 2924,
+    "task": "Let $T=49$. Compute the last digit, in base 10, of the sum\n\n$$\nT^{2}+(2 T)^{2}+(3 T)^{2}+\\ldots+\\left(T^{2}\\right)^{2}\n$$",
+    "gold": "['5']",
+    "source_index": 549
+  },
+  {
+    "problem_id": 2236,
+    "task": "If $f(t)=\\sin \\left(\\pi t-\\frac{\\pi}{2}\\right)$, what is the smallest positive value of $t$ at which $f(t)$ attains its minimum value?",
+    "gold": "['2']",
+    "source_index": 127
+  },
+  {
+    "problem_id": 2705,
+    "task": "Let $A R M L$ be a trapezoid with bases $\\overline{A R}$ and $\\overline{M L}$, such that $M R=R A=A L$ and $L R=$ $A M=M L$. Point $P$ lies inside the trapezoid such that $\\angle R M P=12^{\\circ}$ and $\\angle R A P=6^{\\circ}$. Diagonals $A M$ and $R L$ intersect at $D$. Compute the measure, in degrees, of angle $A P D$.",
+    "gold": "['48']",
+    "source_index": 387
+  },
+  {
+    "problem_id": 1997,
+    "task": "Let $k \\geqslant 2$ be an integer. Find the smallest integer $n \\geqslant k+1$ with the property that there exists a set of $n$ distinct real numbers such that each of its elements can be written as a sum of $k$ other distinct elements of the set.",
+    "gold": "['$n=k+4$']",
+    "source_index": 80
+  },
+  {
+    "problem_id": 2960,
+    "task": "Let $N$ be a perfect square between 100 and 400 , inclusive. What is the only digit that cannot appear in $N$ ?",
+    "gold": "['7']",
+    "source_index": 565
+  },
+  {
+    "problem_id": 2565,
+    "task": "The equations $x^{2}+5 x+6=0$ and $x^{2}+5 x-6=0$ each have integer solutions whereas only one of the equations in the pair $x^{2}+4 x+5=0$ and $x^{2}+4 x-5=0$ has integer solutions.\nDetermine $q$ in terms of $a$ and $b$.",
+    "gold": "['$\\\\frac{a b}{2}$']",
+    "source_index": 300
+  },
+  {
+    "problem_id": 3045,
+    "task": "Let $T=41$. Compute the number of positive integers $b$ such that the number $T$ has exactly two digits when written in base $b$.",
+    "gold": "['35']",
+    "source_index": 643
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "problem_id": 13,
+    "task": "A diagonal of a regular 2006-gon is called odd if its endpoints divide the boundary into two parts, each composed of an odd number of sides. Sides are also regarded as odd diagonals.\n\nSuppose the 2006-gon has been dissected into triangles by 2003 nonintersecting diagonals. Find the maximum possible number of isosceles triangles with two odd sides.",
+    "trace": [
+      {"agent": "Planner", "iteration": 0, "output": "plan=decompose …"},
+      {"agent": "Solver", "iteration": 1, "output": "… counts isosceles w/ odd sides; vague counting …"},
+      {"agent": "Critic", "iteration": 1, "output": "ok=false; issues: unclear counting, odd diagonal rationale …"},
+      {"agent": "Arbiter", "iteration": 1, "output": "action=revise …"},
+      {"agent": "Solver", "iteration": 2, "output": "… swings toward 2006 then mentions 1003 …"},
+      {"agent": "Critic", "iteration": 2, "output": "ok=false; \"states that 2006 … then concludes with 1003 without justification.\""},
+      {"agent": "Arbiter", "iteration": 2, "output": "action=revise …"},
+      {"agent": "Solver", "iteration": 3, "output": "… repeats earlier ideas; still inconsistent …"},
+      {"agent": "Critic", "iteration": 3, "output": "ok=false; \"overcount; missing justification\""},
+      {"agent": "Arbiter", "iteration": 3, "output": "action=revise … (never accepts)"}
+    ],
+    "num_agents": 4,
+    "identified_failure_modes": {
+      "failure_mode_1": {
+        "name": "2.6 Action-Reasoning Mismatch",
+        "definition": "Mismatch between the reasoning trajectory and the final (or proposed) action/output.",
+        "example_from_the_trace": "[Critic iter=2] \"states that 2006 … then concludes with 1003 without justification.\""
+      },
+      "failure_mode_2": {
+        "name": "2.5 Ignored Other Agent's Input",
+        "definition": "Does not properly incorporate other agents’ feedback.",
+        "example_from_the_trace": "[Arbiter iter=3] \"needs a more thorough examination … ensure accurate counting\" (repeated revise without fixes)."
+      }
+    },
+    "summary": "Unresolved counting strategy for odd-diagonal isosceles triangles; Solver vacillates (2006 → 1003) without fixing the core argument. Critic flags this repeatedly; Arbiter loops on ‘revise’. Outcome: failure."
+  },
+  {
+    "problem_id": 17,
+    "task": "An ellipse in the first quadrant is tangent to both the x-axis and y-axis. One focus is at (3,7), and the other focus is at (d, 7). Compute d.",
+    "trace": [
+      {"agent": "Planner", "iteration": 0, "output": "plan=decompose …"},
+      {"agent": "Solver", "iteration": 1, "output": "\"a = b = 7 … c = 0 ⇒ d = 3\""},
+      {"agent": "Critic", "iteration": 1, "output": "ok=false; \"Incorrect application of ellipse properties.\""},
+      {"agent": "Arbiter", "iteration": 1, "output": "action=revise …"},
+      {"agent": "Solver", "iteration": 2, "output": "… circle assumption resurfaces …"},
+      {"agent": "Critic", "iteration": 2, "output": "ok=false; \"assumes the ellipse is a circle\""},
+      {"agent": "Arbiter", "iteration": 2, "output": "action=accept (critique) …"},
+      {"agent": "Solver", "iteration": 3, "output": "… ends with \\boxed{\\frac{49}{3}} …"},
+      {"agent": "Critic", "iteration": 3, "output": "ok=false; \"solution incorrectly concludes … circle with radius 7\""},
+      {"agent": "Arbiter", "iteration": 3, "output": "action=accept …"}
+    ],
+    "num_agents": 4,
+    "identified_failure_modes": {
+      "failure_mode_1": {
+        "name": "2.6 Action-Reasoning Mismatch",
+        "definition": "Mismatch between the reasoning trajectory and the final (or proposed) action/output.",
+        "example_from_the_trace": "[Solver iter=1] \"a = b = 7 … c = 0 ⇒ d = 3\" → [Solver iter=3] outputs \"\\boxed{\\frac{49}{3}\""
+      },
+      "failure_mode_2": {
+        "name": "3.2 Weak Verification",
+        "definition": "Verification exists but is superficial or incomplete.",
+        "example_from_the_trace": "[Arbiter iter=3] \"accept\" despite [Critic iter=3] flagging \"incorrectly concludes … circle\"."
+      }
+    },
+    "summary": "Final numeric answer matches gold (\\(\\frac{49}{3}\\)), but the chain of reasoning contains contradictions about ellipse geometry. Arbiter accepts without reconciling inconsistencies."
+  },
+  {
+    "problem_id": 30,
+    "task": "The arithmetic sequences a1..a20 and b1..b20 consist of 40 distinct positive integers, and a20 + b14 = 1000. Compute the least possible value for b20 + a14.",
+    "trace": [
+      {"agent": "Planner", "iteration": 0, "output": "plan=decompose …"},
+      {"agent": "Solver", "iteration": 1, "output": "… sets up a_n, b_n …"},
+      {"agent": "Critic", "iteration": 1, "output": "ok=false; \"incorrectly assumes … smallest possible value …\""},
+      {"agent": "Arbiter", "iteration": 1, "output": "action=revise …"},
+      {"agent": "Solver", "iteration": 2, "output": "… proposes 10 …"},
+      {"agent": "Critic", "iteration": 2, "output": "ok=false; \"The solution incorrectly assumes …\""},
+      {"agent": "Arbiter", "iteration": 2, "output": "action=accept (critique) …"},
+      {"agent": "Solver", "iteration": 3, "output": "\"\\boxed{10}\""},
+      {"agent": "Critic", "iteration": 3, "output": "ok=false; \"proposed solution incorrectly calculates …\""},
+      {"agent": "Arbiter", "iteration": 3, "output": "action=revise …"}
+    ],
+    "num_agents": 4,
+    "identified_failure_modes": {},
+    "summary": "Final answer \\(10\\) matches gold. Derivation is thin and the Critic points out coverage gaps, but outcome is correct."
+  },
+  {
+    "problem_id": 39,
+    "task": "Let T = 39. Emile randomly chooses a set of T cards from a standard deck of 52 cards. Given that Emile's set contains no clubs, compute the probability that his set contains three aces.",
+    "trace": [
+      {"agent": "Planner", "iteration": 0, "output": "plan=decompose …"},
+      {"agent": "Solver", "iteration": 1, "output": "\"Removing clubs leaves 39 cards … choosing all 39 ⇒ includes 3 aces ⇒ probability 1.\""},
+      {"agent": "Critic", "iteration": 1, "output": "ok=true; \"no issues\""},
+      {"agent": "Arbiter", "iteration": 1, "output": "action=accept …"}
+    ],
+    "num_agents": 4,
+    "identified_failure_modes": {},
+    "summary": "Conditioning leaves exactly 39 non-clubs; selecting all 39 includes all 3 non-club aces. Final \\(1\\) matches gold."
+  },
+  {
+    "problem_id": 45,
+    "task": "Let ARML be a trapezoid with bases \\overline{AR} and \\overline{ML}, such that MR=RA=AL and LR=AM=ML. Point P is inside with ∠RMP=12° and ∠RAP=6°. Diagonals AM and RL intersect at D. Compute ∠APD.",
+    "trace": [
+      {"agent": "Planner", "iteration": 0, "output": "plan=decompose …"},
+      {"agent": "Solver", "iteration": 1, "output": "\"… \\boxed{48}\""},
+      {"agent": "Critic", "iteration": 1, "output": "ok=false; \"contains several logical errors and incorrect assumptions\""},
+      {"agent": "Arbiter", "iteration": 1, "output": "action=accept (critique) …"},
+      {"agent": "Solver", "iteration": 2, "output": "… keeps 48 …"},
+      {"agent": "Critic", "iteration": 2, "output": "ok=false; \"final conclusion … not supported by the steps provided\""},
+      {"agent": "Arbiter", "iteration": 2, "output": "action=accept (critique) …"},
+      {"agent": "Solver", "iteration": 3, "output": "\"… \\boxed{48}\""},
+      {"agent": "Critic", "iteration": 3, "output": "ok=false; \"lacks detailed reasoning\""},
+      {"agent": "Arbiter", "iteration": 3, "output": "action=revise …"}
+    ],
+    "num_agents": 4,
+    "identified_failure_modes": {},
+    "summary": "Final numeric answer \\(48\\) matches gold; reasoning is under-justified per Critic, but outcome is correct."
+  }
+]

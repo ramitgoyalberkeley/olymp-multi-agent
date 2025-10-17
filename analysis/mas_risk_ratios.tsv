@@ -1,0 +1,6 @@
+label	risk_ratio	P(fail|L)	P(fail|~L)	support_L	support_~L
+2.5 Ignored Other Agent's Input	2.286	1.000	0.437	2	48
+2.6 Action-Reasoning Mismatch	1.358	0.517	0.381	29	21
+3.3 No or Incorrect Verification	1.107	0.481	0.435	27	23
+3.2 Weak Verification	0.627	0.333	0.531	18	32
+2.3 Task Derailment	0.000	0.000	0.469	1	49

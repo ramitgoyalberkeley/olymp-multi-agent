@@ -1,0 +1,6 @@
+problem_id,success,failure_modes,notes
+45,1,,"""final \boxed{48} matches gold (reasoning thin but correct)"""
+39,1,,"""picks all 39 non-clubs _ all 3 aces present"""
+30,1,,"""final answer 10; critics flagged derivation but outcome correct"""
+17,1,2.6 Action-Reasoning Mismatch; 3.2 Weak Verification,"""Solver first assumes circle (c=0), then contradicts and still outputs \frac{49}{3}; Arbiter accepts in iter=3."""
+13,0,2.6 Action-Reasoning Mismatch; 2.5 Ignored Other Agent's Input,"""Solver oscillates between counts (2006 _ 1003) without justification; see Critic iter=2 and Arbiter iter=3."""

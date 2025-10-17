@@ -1,0 +1,182 @@
+{
+  "universe_modes": [
+    "2.3 Task Derailment",
+    "2.5 Ignored Other Agent's Input",
+    "2.6 Action-Reasoning Mismatch",
+    "3.2 Weak Verification",
+    "3.3 No or Incorrect Verification"
+  ],
+  "correlation_with_success(MAST)": {
+    "2.3 Task Derailment": -0.10539912519089138,
+    "2.5 Ignored Other Agent's Input": NaN,
+    "2.6 Action-Reasoning Mismatch": -0.01761804087385482,
+    "3.2 Weak Verification": 0.04552703253059381,
+    "3.3 No or Incorrect Verification": -0.3481346566171464
+  },
+  "jaccard_manual_vs_mast": {
+    "2.3 Task Derailment": 0.0,
+    "2.5 Ignored Other Agent's Input": 0.0,
+    "2.6 Action-Reasoning Mismatch": 0.10810810810810811,
+    "3.2 Weak Verification": 0.0,
+    "3.3 No or Incorrect Verification": 0.0
+  },
+  "manual_vs_mast_micro": {
+    "tp": 4,
+    "fp": 96,
+    "fn": 12,
+    "precision": 0.04,
+    "recall": 0.25,
+    "f1": 0.06896551724137932
+  },
+  "manual_vs_mast_per_mode": {
+    "2.3 Task Derailment": {
+      "tp": 0,
+      "fp": 10,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": NaN,
+      "f1": NaN,
+      "support_mast": 10,
+      "support_manual": 0
+    },
+    "2.5 Ignored Other Agent's Input": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 4,
+      "precision": NaN,
+      "recall": 0.0,
+      "f1": NaN,
+      "support_mast": 0,
+      "support_manual": 4
+    },
+    "2.6 Action-Reasoning Mismatch": {
+      "tp": 4,
+      "fp": 29,
+      "fn": 4,
+      "precision": 0.12121212121212122,
+      "recall": 0.5,
+      "f1": 0.1951219512195122,
+      "support_mast": 33,
+      "support_manual": 8
+    },
+    "3.2 Weak Verification": {
+      "tp": 0,
+      "fp": 8,
+      "fn": 4,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": NaN,
+      "support_mast": 8,
+      "support_manual": 4
+    },
+    "3.3 No or Incorrect Verification": {
+      "tp": 0,
+      "fp": 49,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": NaN,
+      "f1": NaN,
+      "support_mast": 49,
+      "support_manual": 0
+    }
+  },
+  "pearson_manual_mast_by_mode": {
+    "2.3 Task Derailment": NaN,
+    "2.5 Ignored Other Agent's Input": NaN,
+    "2.6 Action-Reasoning Mismatch": 0.045527032530593814,
+    "3.2 Weak Verification": -0.08084520834544433,
+    "3.3 No or Incorrect Verification": NaN
+  },
+  "mast_distribution": {
+    "3.3 No or Incorrect Verification": 49,
+    "2.6 Action-Reasoning Mismatch": 33,
+    "2.3 Task Derailment": 10,
+    "3.2 Weak Verification": 8
+  },
+  "mast_distribution_success_only": {
+    "3.3 No or Incorrect Verification": 15,
+    "2.6 Action-Reasoning Mismatch": 14,
+    "3.2 Weak Verification": 4,
+    "2.3 Task Derailment": 3
+  },
+  "mast_distribution_failure_only": {
+    "3.3 No or Incorrect Verification": 34,
+    "2.6 Action-Reasoning Mismatch": 19,
+    "2.3 Task Derailment": 7,
+    "3.2 Weak Verification": 4
+  },
+  "mast_cooccurrence": {
+    "2.3 Task Derailment": {
+      "2.3 Task Derailment": 10,
+      "2.5 Ignored Other Agent's Input": 0,
+      "2.6 Action-Reasoning Mismatch": 2,
+      "3.2 Weak Verification": 0,
+      "3.3 No or Incorrect Verification": 7
+    },
+    "2.5 Ignored Other Agent's Input": {
+      "2.3 Task Derailment": 0,
+      "2.5 Ignored Other Agent's Input": 0,
+      "2.6 Action-Reasoning Mismatch": 0,
+      "3.2 Weak Verification": 0,
+      "3.3 No or Incorrect Verification": 0
+    },
+    "2.6 Action-Reasoning Mismatch": {
+      "2.3 Task Derailment": 2,
+      "2.5 Ignored Other Agent's Input": 0,
+      "2.6 Action-Reasoning Mismatch": 33,
+      "3.2 Weak Verification": 1,
+      "3.3 No or Incorrect Verification": 26
+    },
+    "3.2 Weak Verification": {
+      "2.3 Task Derailment": 0,
+      "2.5 Ignored Other Agent's Input": 0,
+      "2.6 Action-Reasoning Mismatch": 1,
+      "3.2 Weak Verification": 8,
+      "3.3 No or Incorrect Verification": 0
+    },
+    "3.3 No or Incorrect Verification": {
+      "2.3 Task Derailment": 7,
+      "2.5 Ignored Other Agent's Input": 0,
+      "2.6 Action-Reasoning Mismatch": 26,
+      "3.2 Weak Verification": 0,
+      "3.3 No or Incorrect Verification": 49
+    }
+  },
+  "manual_cooccurrence": {
+    "2.3 Task Derailment": {
+      "2.3 Task Derailment": 0,
+      "2.5 Ignored Other Agent's Input": 0,
+      "2.6 Action-Reasoning Mismatch": 0,
+      "3.2 Weak Verification": 0,
+      "3.3 No or Incorrect Verification": 0
+    },
+    "2.5 Ignored Other Agent's Input": {
+      "2.3 Task Derailment": 0,
+      "2.5 Ignored Other Agent's Input": 4,
+      "2.6 Action-Reasoning Mismatch": 4,
+      "3.2 Weak Verification": 0,
+      "3.3 No or Incorrect Verification": 0
+    },
+    "2.6 Action-Reasoning Mismatch": {
+      "2.3 Task Derailment": 0,
+      "2.5 Ignored Other Agent's Input": 4,
+      "2.6 Action-Reasoning Mismatch": 8,
+      "3.2 Weak Verification": 4,
+      "3.3 No or Incorrect Verification": 0
+    },
+    "3.2 Weak Verification": {
+      "2.3 Task Derailment": 0,
+      "2.5 Ignored Other Agent's Input": 0,
+      "2.6 Action-Reasoning Mismatch": 4,
+      "3.2 Weak Verification": 4,
+      "3.3 No or Incorrect Verification": 0
+    },
+    "3.3 No or Incorrect Verification": {
+      "2.3 Task Derailment": 0,
+      "2.5 Ignored Other Agent's Input": 0,
+      "2.6 Action-Reasoning Mismatch": 0,
+      "3.2 Weak Verification": 0,
+      "3.3 No or Incorrect Verification": 0
+    }
+  }
+}

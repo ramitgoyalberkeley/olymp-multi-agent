@@ -1,0 +1,4 @@
+label	risk_ratio	P(fail|L)	P(fail|~L)	support_L	support_~L
+2.6 Action-Reasoning Mismatch	2.110	0.615	0.292	26	24
+3.3 No or Incorrect Verification	1.091	0.500	0.458	2	48
+3.2 Weak Verification	0.540	0.405	0.750	42	8

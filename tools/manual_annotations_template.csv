@@ -1,0 +1,6 @@
+problem_id,failure_modes,success,notes
+# Put semi-colon separated failure modes you identified for your 5 hand-picked samples.
+# Example rows:
+# 3,Spec-ReqMismatch;Math-InvalidAlgebra,0,"Forgot domain restriction; linearization error"
+# 14,InterAgent-Contradiction,0,"Solver/critic deadlocked on two incompatible parses"
+# 22,Verify-TerminationMiss;Math-UnitInconsistency,1,"Found solution but missed unit; arbiter fixed"
